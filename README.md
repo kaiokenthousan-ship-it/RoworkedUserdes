@@ -48,4 +48,4 @@ git remote add origin https://github.com/YOUR-USERNAME/mind-melt-react.git
 git push -u origin main
 ```
 
-Replace the remote URL with your own public repository URL. Do not upload `node_modules` or `dist`.
+
