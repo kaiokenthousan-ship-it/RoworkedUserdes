@@ -2,6 +2,12 @@
 
 A simplified React rebuild of the supplied Mind Melt USERDES prototype.
 
+## Live demo
+
+https://kaiokenthousan-ship-it.github.io/RoworkedUserdes/
+
+The site is deployed to GitHub Pages on each push to `main`.
+
 ## Run
 1. Install Node.js LTS.
 2. Open this folder in VS Code.
